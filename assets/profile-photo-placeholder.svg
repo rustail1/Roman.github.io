@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1200" viewBox="0 0 960 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Место для портретной фотографии</title>
+  <desc id="desc">Нейтральная заглушка с силуэтом человека для будущего портрета.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a202c"/>
+      <stop offset="1" stop-color="#10141c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="22%" r="65%">
+      <stop offset="0" stop-color="#e9ad45" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#e9ad45" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="1200" fill="url(#bg)"/>
+  <rect width="960" height="1200" fill="url(#glow)"/>
+  <g fill="none" stroke="#343c4a" stroke-width="2" opacity=".55">
+    <path d="M80 96h110M80 96v110M880 96H770M880 96v110M80 1104h110M80 1104V994M880 1104H770M880 1104V994"/>
+  </g>
+  <g transform="translate(0 4)">
+    <circle cx="480" cy="390" r="154" fill="#252c39"/>
+    <path d="M214 954c18-230 126-352 266-352s248 122 266 352" fill="#252c39"/>
+    <circle cx="480" cy="390" r="152" fill="none" stroke="#3b4453" stroke-width="3"/>
+    <path d="M216 954c18-228 126-350 264-350s246 122 264 350" fill="none" stroke="#3b4453" stroke-width="3"/>
+  </g>
+  <g text-anchor="middle" font-family="Inter, Arial, sans-serif">
+    <text x="480" y="1032" fill="#f2f4f7" font-size="34" font-weight="700">Ваше фото</text>
+    <text x="480" y="1081" fill="#b5bcc8" font-size="24">Вертикальный портрет 4:5</text>
+  </g>
+</svg>
